@@ -1,10 +1,15 @@
+
 ## 🖥️ Demonstração do sistema
 
-### Visão geral
-![Visão geral](imagens/visao-geral.png)
+### 📊 Painel de controle
 
-### Produtos
-![Produtos](imagens/produtos.png)
+![Painel de controle](./imagens/visao-geral.png)
 
-### Resumo mensal
-![Resumo mensal](imagens/resumo-mensal.png)
+### 📦 Controle de produtos
+
+![Controle de produtos](./imagens/produtos.png)
+
+### 📈 Resumo mensal
+
+![Resumo mensal](./imagens/resumo-mensal.png)
+
