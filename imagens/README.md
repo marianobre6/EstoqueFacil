@@ -1,15 +1,3 @@
+<img width="1898" height="1011" alt="Captura de tela 2026-11-30 005921" src="https://github.com/user-attachments/assets/4a073fef-50cf-40d5-bb14-e60d1fa82982" />
 
-## 🖥️ Demonstração do sistema
-
-### 📊 Painel de controle
-
-![Painel de controle](./imagens/visao-geral.png)
-
-### 📦 Controle de produtos
-
-![Controle de produtos](./imagens/produtos.png)
-
-### 📈 Resumo mensal
-
-![Resumo mensal](./imagens/resumo-mensal.png)
 
